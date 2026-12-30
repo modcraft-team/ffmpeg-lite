@@ -1,0 +1,14 @@
+--- a/configure
++++ b/configure
+@@ -3910,3 +3910,4 @@
+ mov_demuxer_suggest="iamfdec zlib"
++# Modified by ModCraft on 2026-12-30 for the audio-only build.
+-mov_muxer_select="iso_media iso_writer riffenc rtpenc_chain vp9_superframe_bsf aac_adtstoasc_bsf ac3_parser"
++mov_muxer_select="iso_media iso_writer riffenc rtpenc_chain aac_adtstoasc_bsf ac3_parser"
+ mov_muxer_suggest="iamfenc"
+@@ -4318,4 +4319,2 @@
+-ffmpeg_select="aformat_filter anull_filter atrim_filter crop_filter
+-               format_filter hflip_filter null_filter rotate_filter
+-               transpose_filter trim_filter vflip_filter"
++ffmpeg_select="aformat_filter anull_filter atrim_filter"
+ ffmpeg_suggest="ole32 psapi shell32"
